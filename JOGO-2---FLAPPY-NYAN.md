@@ -15,7 +15,7 @@ _* Baseado no jogo: Flappy Bird (Android/iOS)._
 * PULO: Barra de Espaço, Mouse Click ou apenas toque na tela se possuir Touch Screen disponível.
 
 ## DESENVOLVEDORES:
-* [https://www.facebook.com/dayvison.lemos](Dayvison Lemos)
+* [Dayvison Lemos](https://www.facebook.com/dayvison.lemos)
 * [Thomas Silva](https://www.facebook.com/thomasilva)
 * [Tiago Parente](https://www.facebook.com/tiago.parente.85)
 
