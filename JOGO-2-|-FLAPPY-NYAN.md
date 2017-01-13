@@ -2,7 +2,7 @@
 #**OUTROS JOGOS: [https://tiagop85.github.io/](https://tiagop85.github.io/)**
 ***
 
-#**LINK PARA O JOGO: [FLAPPY NYAN](https://tiagop85.github.io/FlappyNyan)**
+#**LINK PARA O JOGO 2: [FLAPPY NYAN](https://tiagop85.github.io/FlappyNyan)**
 ![FLAPPY NYAN](https://github.com/tiagop85/FlappyNyan/blob/master/imagens/banner/banner.png)
 
 ## OBJETIVO:
